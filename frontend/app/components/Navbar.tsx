@@ -17,7 +17,7 @@ export default function Navbar() {
     const token = localStorage.getItem("token");
     if (!token) return;
 
-    fetch("http://localhost:5000/api/auth/me", {
+    fetch("https://task-app-fqtu.onrender.com/api/auth/me", {
       headers: {
         Authorization: `Bearer ${token}`,
       },

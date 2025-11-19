@@ -5,7 +5,7 @@ import TaskItem from "../components/TaskItem";
 import TaskForm from "../components/TaskForm";
 import Navbar from "../components/Navbar";
 
-const API_URL = "http://localhost:5000/api";
+const API_URL = "https://task-app-fqtu.onrender.com/api";
 
 export default function TasksPage() {
   const [tasks, setTasks] = useState<
