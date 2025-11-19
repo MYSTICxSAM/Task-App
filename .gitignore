@@ -1,7 +1,7 @@
-my-app/.git
-my-app/.env
-my-app/node_modules
-my-app/.next
+frontend/.git
+frontend/.env
+frontend/node_modules
+frontend/.next
 
 
 backend/.git
