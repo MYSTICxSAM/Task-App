@@ -1,0 +1,10 @@
+my-app/.git
+my-app/.env
+my-app/node_modules
+my-app/.next
+
+
+backend/.git
+backend/.env
+backend/node_modules
+
